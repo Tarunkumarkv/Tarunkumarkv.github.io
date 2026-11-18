@@ -1,0 +1,789 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="paper">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tarun Kumar K.V — VLSI &amp; Electronics Engineering</title>
+  <meta name="description" content="Tarun Kumar K.V — B.Tech Electronics and Communication Engineering undergraduate at Manipal Institute of Technology focusing on VLSI design, Verilog HDL, RTL-to-GDSII ASIC flows, and hardware validation." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand-group">
+        <a href="#top" class="brand">Tarun Kumar K.V</a>
+        <span class="brand-tag">ECE &middot; MIT Manipal &middot; &rsquo;27</span>
+      </div>
+
+      <div class="header-right">
+        <nav class="site-nav" aria-label="Primary">
+          <a href="#experience">Experience</a>
+          <a href="#projects">Projects</a>
+          <a href="#stack">Stack</a>
+          <a href="#education">Education</a>
+          <a href="#certifications">Credentials</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <button type="button" class="surface-switch" id="theme-toggle" aria-label="Toggle Paper and Cleanroom visual surface" title="Switch surface mode">
+          <span class="is-on" data-surface="paper">Paper</span>
+          <span data-surface="cleanroom">Lab</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="page">
+
+    <!-- Masthead + Interactive Silicon Floorplan -->
+    <section class="masthead" aria-label="Introduction and Interactive Floorplan">
+      <div class="kicker-row">
+        <p class="kicker">B.Tech Electronics &amp; Communication Engineering &middot; Manipal Institute of Technology</p>
+        <span class="doc-rev">DIE FLOORPLAN &middot; REV 2027.1</span>
+      </div>
+
+      <div class="masthead-grid">
+        <div>
+          <h1>Tarun Kumar K.V</h1>
+          <p class="lead">
+            Final-year Electronics and Communication Engineering undergraduate focused on digital IC design,
+            Verilog HDL, open-source RTL-to-GDSII ASIC flows, basic microcontroller interfacing, and
+            bench-level hardware validation.
+          </p>
+
+          <div class="key-metrics" aria-label="Selected Summary Figures">
+            <div>
+              <span class="metric-val">20 MHz</span>
+              <span class="metric-lbl">RTL-to-GDSII ASIC</span>
+            </div>
+            <div>
+              <span class="metric-val">3 &middot; 4</span>
+              <span class="metric-lbl">NPTEL VLSI &middot; Coursera</span>
+            </div>
+            <div>
+              <span class="metric-val">Jan &rsquo;27</span>
+              <span class="metric-lbl">8th-Sem Intern Ready</span>
+            </div>
+          </div>
+
+          <div class="action-links">
+            <a href="mailto:kvtarun2005@gmail.com">kvtarun2005@gmail.com</a>
+            <button type="button" class="copy-btn" id="copy-email-btn" data-email="kvtarun2005@gmail.com">Copy email</button>
+            <a href="https://www.linkedin.com/in/tarun-kumar-133b012b8" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://github.com/Tarunkumarkv" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </div>
+        </div>
+
+        <!-- Interactive Silicon Die Floorplan -->
+        <div class="die-card" aria-label="Interactive Silicon Floorplan Portfolio Map">
+          <div class="die-header">
+            <span>MACRO FLOORPLAN // CLICK BLOCK TO INSPECT</span>
+            <span>6 MACROS &middot; <span style="text-transform:none">400 &times; 280 &mu;m</span></span>
+          </div>
+
+          <svg class="die-svg" viewBox="0 0 460 310" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Interactive IC floorplan with six engineering macros">
+            <!-- Outer Pad Ring -->
+            <rect x="18" y="18" width="424" height="274" fill="none" stroke="var(--rule-strong)" stroke-width="1" stroke-dasharray="4 3" />
+            <!-- Core Boundary -->
+            <rect x="30" y="30" width="400" height="250" fill="none" stroke="var(--ink)" stroke-width="1.2" />
+
+            <!-- Top & Bottom I/O Bond Pads -->
+            <g fill="var(--rule-strong)">
+              <rect x="64" y="12" width="14" height="6" />
+              <rect x="124" y="12" width="14" height="6" />
+              <rect x="184" y="12" width="14" height="6" />
+              <rect x="262" y="12" width="14" height="6" />
+              <rect x="322" y="12" width="14" height="6" />
+              <rect x="382" y="12" width="14" height="6" />
+              <rect x="64" y="292" width="14" height="6" />
+              <rect x="124" y="292" width="14" height="6" />
+              <rect x="184" y="292" width="14" height="6" />
+              <rect x="262" y="292" width="14" height="6" />
+              <rect x="322" y="292" width="14" height="6" />
+              <rect x="382" y="292" width="14" height="6" />
+              <rect x="12" y="64" width="6" height="14" />
+              <rect x="12" y="148" width="6" height="14" />
+              <rect x="12" y="226" width="6" height="14" />
+              <rect x="442" y="64" width="6" height="14" />
+              <rect x="442" y="148" width="6" height="14" />
+              <rect x="442" y="226" width="6" height="14" />
+            </g>
+
+            <!-- Metal-Layer Routing Bus Traces -->
+            <path class="die-trace" data-trace="m0" d="M 248 94 L 268 94 L 268 78 L 284 78" />
+            <path class="die-trace" data-trace="m0" d="M 142 154 L 142 178" />
+            <path class="die-trace" data-trace="m1" d="M 350 132 L 350 154" />
+            <path class="die-trace" data-trace="m2" d="M 232 218 L 268 218 L 268 202 L 284 202" />
+            <path class="die-trace" data-trace="m3" d="M 284 196 L 260 196 L 260 132 L 248 132" />
+            <path class="die-trace" data-trace="m4" d="M 142 258 L 142 280" />
+            <path class="die-trace" data-trace="m5" d="M 350 258 L 350 280" />
+
+            <!-- M0: Ultrasonic ASIC (Hero Macro) -->
+            <g class="die-macro is-active" data-macro="m0" data-target="proj-01" data-id="M0 // ULTRASONIC_ASIC" data-spec="20 MHz FSM · 10-bit Trig · 16-bit Echo · OpenLane 2 GDSII" tabindex="0" role="button" aria-label="Inspect Ultrasonic Parking Sensor ASIC project">
+              <rect class="macro-body" x="44" y="44" width="204" height="110" rx="1" />
+              <line x1="44" y1="68" x2="248" y2="68" stroke="var(--rule)" stroke-width="0.9" />
+              <text class="macro-code" x="54" y="60">M0 &middot; ASIC / RTL-TO-GDSII</text>
+              <text class="macro-name" x="54" y="92">Ultrasonic Sensor ASIC</text>
+              <text class="macro-sub" x="54" y="110">Verilog HDL &middot; 20 MHz FSM</text>
+              <text class="macro-sub" x="54" y="126">OpenLane 2 &middot; Yosys &middot; Magic</text>
+              <text class="macro-sub" x="54" y="142">Icarus Verilog &middot; KLayout</text>
+            </g>
+
+            <!-- M1: n-bit Booth Multiplier -->
+            <g class="die-macro is-navy" data-macro="m1" data-target="proj-02" data-id="M1 // BOOTH_MULT_N" data-spec="Parameterizable n-bit Signed Multiplier · Verilog HDL · EPwave" tabindex="0" role="button" aria-label="Inspect n-bit Booth Algorithm Multiplier project">
+              <rect class="macro-body" x="284" y="44" width="132" height="88" rx="1" />
+              <line x1="284" y1="68" x2="416" y2="68" stroke="var(--rule)" stroke-width="0.9" />
+              <text class="macro-code" x="294" y="60">M1 &middot; ARITH RTL</text>
+              <text class="macro-name" x="294" y="90">Booth Multiplier</text>
+              <text class="macro-sub" x="294" y="106">n-bit Parameterized</text>
+              <text class="macro-sub" x="294" y="120">Verilog &middot; EPwave</text>
+            </g>
+
+            <!-- M3: Accessteq Hardware Internship -->
+            <g class="die-macro" data-macro="m3" data-target="experience" data-id="M2 // ACCESSTEQ_LAB" data-spec="Production Line Intern · SMD/Rework · Grove NFC · UART/SPI/I2C" tabindex="0" role="button" aria-label="Inspect Accessteq Systems Internship">
+              <rect class="macro-body" x="284" y="154" width="132" height="104" rx="1" />
+              <line x1="284" y1="178" x2="416" y2="178" stroke="var(--rule)" stroke-width="0.9" />
+              <text class="macro-code" x="294" y="170">M2 &middot; INDUSTRY</text>
+              <text class="macro-name" x="294" y="199">Accessteq Systems</text>
+              <text class="macro-sub" x="294" y="215">SMD &amp; Through-Hole</text>
+              <text class="macro-sub" x="294" y="230">UART / SPI / I2C</text>
+              <text class="macro-sub" x="294" y="245">Circuit Validation</text>
+            </g>
+
+            <!-- M2: STM32 Air Quality Monitor -->
+            <g class="die-macro is-navy" data-macro="m2" data-target="proj-03" data-id="M3 // STM32_AQM" data-spec="STM32F103C8T6 Blue Pill · C · MQ-135, PM2.5, DS18B20" tabindex="0" role="button" aria-label="Inspect STM32 Air Quality Monitoring System project">
+              <rect class="macro-body" x="44" y="178" width="114" height="80" rx="1" />
+              <line x1="44" y1="200" x2="158" y2="200" stroke="var(--rule)" stroke-width="0.9" />
+              <text class="macro-code" x="52" y="193">M3 &middot; MCU</text>
+              <text class="macro-name" x="52" y="220">STM32 AQM</text>
+              <text class="macro-sub" x="52" y="236">Blue Pill &middot; C</text>
+              <text class="macro-sub" x="52" y="249">Multi-Sensor</text>
+            </g>
+
+            <!-- M4: 4-Bit TTL Logic Calculator -->
+            <g class="die-macro" data-macro="m4" data-target="proj-04" data-id="M4 // TTL_4BIT_CALC" data-spec="74-Series ICs (7483, 7404, 7408, 74153) · Proteus" tabindex="0" role="button" aria-label="Inspect 4-Bit Binary Calculator project">
+              <rect class="macro-body" x="172" y="178" width="98" height="36" rx="1" />
+              <text class="macro-code" x="180" y="192">M4 &middot; 74-TTL</text>
+              <text class="macro-sub" x="180" y="206">4-Bit Calc</text>
+            </g>
+
+            <!-- M5: AODV MANET Simulation -->
+            <g class="die-macro is-navy" data-macro="m5" data-target="proj-05" data-id="M5 // AODV_MANET" data-spec="50-Node MANET Black Hole Attack · PDR 98% to <20%" tabindex="0" role="button" aria-label="Inspect AODV Black Hole Simulation project">
+              <rect class="macro-body" x="172" y="222" width="98" height="36" rx="1" />
+              <text class="macro-code" x="180" y="236">M5 &middot; NETSIM</text>
+              <text class="macro-sub" x="180" y="250">AODV 50-Node</text>
+            </g>
+          </svg>
+
+          <div class="die-inspector" id="die-inspector">
+            <span class="inspector-id" id="inspector-id">M0 // ULTRASONIC_ASIC</span>
+            <span class="inspector-spec" id="inspector-spec">20 MHz FSM &middot; 10-bit Trig &middot; 16-bit Echo &middot; OpenLane 2 GDSII</span>
+            <span class="inspector-hint">Jump &darr;</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="masthead-footer">
+        <span>Target Hubs: Hyderabad &middot; Bengaluru &middot; Chennai / Tamil Nadu &middot; Remote</span>
+        <span>Availability: 6-Month 8th-Sem Internship (Jan 2027) &middot; Full-Time Graduate Roles (Jul 2027)</span>
+      </div>
+    </section>
+
+    <!-- 01 / Industry Experience -->
+    <section id="experience" class="section reveal" aria-labelledby="heading-experience">
+      <div class="section-rail">
+        <span class="section-index">01 / Experience</span>
+        <h2 id="heading-experience" class="section-title">Industry Work</h2>
+        <p class="section-subtitle">Bench assembly, serial bus integration, and production hardware validation.</p>
+      </div>
+
+      <div class="section-body">
+        <article>
+          <div class="entry-head">
+            <h3 class="entry-role">Production Line Technician Intern</h3>
+            <span class="entry-date">June 2026 &ndash; July 2026</span>
+          </div>
+          <p class="entry-org">Accessteq Systems Pvt Ltd &middot; Chennai, India</p>
+          <ul class="clean-list">
+            <li>
+              Executed hardware assembly and circuit validation, applying through-hole and SMD soldering
+              techniques utilizing solder paste, stencils, and hot air rework stations.
+            </li>
+            <li>
+              Interfaced Grove NFC V1.1 embedded modules with mainboards, configuring UART, SPI, and I2C
+              communication protocols and performing precision wire splicing for secure hardware integration.
+            </li>
+          </ul>
+
+          <div class="bus-strip" aria-label="Hardware Interfaces and Bench Equipment">
+            <span><strong>INTERFACES:</strong> Grove NFC V1.1 &harr; UART &middot; SPI &middot; I2C &harr; Mainboard</span>
+            <span><strong>BENCH FLOW:</strong> Stencil Paste &rarr; SMD / Through-Hole &rarr; Rework &rarr; Validation</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 02 / Selected Engineering Projects -->
+    <section id="projects" class="section reveal" aria-labelledby="heading-projects">
+      <div class="section-rail">
+        <span class="section-index">02 / Projects</span>
+        <h2 id="heading-projects" class="section-title">Engineering Index</h2>
+        <p class="section-subtitle">Interactive RTL-to-GDSII architecture, live timing waveform inspection, Booth register stepping, and hardware builds.</p>
+      </div>
+
+      <div class="section-body">
+        <div class="filter-bar" role="tablist" aria-label="Filter projects by domain">
+          <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">All (5)</button>
+          <button type="button" class="filter-btn" data-filter="vlsi" role="tab" aria-selected="false">VLSI &amp; RTL (2)</button>
+          <button type="button" class="filter-btn" data-filter="hardware" role="tab" aria-selected="false">Embedded &amp; Logic (2)</button>
+          <button type="button" class="filter-btn" data-filter="networks" role="tab" aria-selected="false">Networks (1)</button>
+        </div>
+
+        <div class="project-list">
+
+          <!-- Project 01: Ultrasonic ASIC with Interactive Stage Stepper & GTKWave Timing Analyzer -->
+          <article id="proj-01" class="project-item" data-category="vlsi">
+            <div class="project-top">
+              <div class="project-title-wrap">
+                <span class="project-num">01</span>
+                <h3 class="project-title">Ultrasonic Parking Sensor ASIC Design and Implementation</h3>
+              </div>
+              <span class="project-domain">ASIC / RTL-to-GDSII</span>
+            </div>
+
+            <p class="project-desc">
+              Engineered a modular digital system in Verilog HDL, featuring an FSM-controlled architecture
+              with a 10-bit trigger generator and a 16-bit echo counter for precise distance calculation.
+              Designed combinational magnitude comparators for real-time alarm triggering and sequential
+              logic for synchronized sensor interfacing at a 20MHz operating frequency.
+            </p>
+
+            <div class="instrument-box">
+              <div class="instrument-toolbar">
+                <span class="instrument-title">FIG. 01 &mdash; Interactive Silicon Architecture &amp; 20 MHz Timing Inspector</span>
+                <div class="tab-group" role="tablist" aria-label="Ultrasonic ASIC View Mode">
+                  <button type="button" class="tab-btn is-active" data-asic-tab="flow" role="tab" aria-selected="true">RTL-to-GDSII Flow</button>
+                  <button type="button" class="tab-btn" data-asic-tab="wave" role="tab" aria-selected="false">20 MHz Timing Waveform</button>
+                </div>
+              </div>
+
+              <div class="instrument-body">
+                <!-- Pane A: Architecture + 4-Stage Interactive Flow -->
+                <div class="instrument-pane is-active" id="asic-pane-flow">
+                  <svg class="wave-svg" viewBox="0 0 700 132" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ultrasonic ASIC block diagram">
+                    <rect x="1" y="1" width="698" height="130" stroke="var(--rule)" stroke-width="1" fill="var(--bg)" />
+
+                    <!-- 20MHz Clock -->
+                    <g id="blk-clk">
+                      <rect x="20" y="45" width="96" height="42" stroke="var(--navy)" stroke-width="1.3" fill="var(--navy-wash)" />
+                      <text x="68" y="63" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10.5" fill="var(--navy)" font-weight="500">20 MHz CLK</text>
+                      <text x="68" y="77" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="8.5" fill="var(--ink-muted)">SYNC DOMAIN</text>
+                    </g>
+
+                    <line x1="116" y1="66" x2="146" y2="66" stroke="var(--ink)" stroke-width="1.1" />
+                    <polygon points="146,63 152,66 146,69" fill="var(--ink)" />
+
+                    <!-- FSM Controller -->
+                    <g id="blk-fsm">
+                      <rect x="152" y="36" width="124" height="60" stroke="var(--copper)" stroke-width="1.4" fill="var(--copper-wash)" />
+                      <text x="214" y="61" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10.5" fill="var(--ink)" font-weight="500">FSM CONTROLLER</text>
+                      <text x="214" y="77" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="8.5" fill="var(--ink-muted)">SEQUENTIAL LOGIC</text>
+                    </g>
+
+                    <line x1="276" y1="51" x2="312" y2="51" stroke="var(--ink)" stroke-width="1.1" />
+                    <polygon points="312,48 318,51 312,54" fill="var(--ink)" />
+                    <line x1="276" y1="82" x2="312" y2="82" stroke="var(--ink)" stroke-width="1.1" />
+                    <polygon points="312,79 318,82 312,85" fill="var(--ink)" />
+
+                    <!-- 10-bit Trigger Gen -->
+                    <g id="blk-trig">
+                      <rect x="318" y="25" width="146" height="35" stroke="var(--ink)" stroke-width="1.1" fill="var(--bg-surface)" />
+                      <text x="391" y="46" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="var(--ink)">10-BIT TRIGGER GEN</text>
+                    </g>
+
+                    <!-- 16-bit Echo Counter -->
+                    <g id="blk-echo">
+                      <rect x="318" y="71" width="146" height="35" stroke="var(--ink)" stroke-width="1.1" fill="var(--bg-surface)" />
+                      <text x="391" y="92" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="var(--ink)">16-BIT ECHO COUNTER</text>
+                    </g>
+
+                    <line x1="464" y1="42" x2="626" y2="42" stroke="var(--ink-muted)" stroke-width="1" stroke-dasharray="3 3" />
+                    <text x="568" y="34" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="8.5" fill="var(--ink-muted)">SENSOR TRIG OUT</text>
+
+                    <line x1="464" y1="88" x2="494" y2="88" stroke="var(--ink)" stroke-width="1.1" />
+                    <polygon points="494,85 500,88 494,91" fill="var(--ink)" />
+
+                    <!-- Magnitude Comparators -->
+                    <g id="blk-cmp">
+                      <rect x="500" y="67" width="118" height="42" stroke="var(--ink)" stroke-width="1.2" fill="var(--bg-surface)" />
+                      <text x="559" y="85" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9.5" fill="var(--ink)" font-weight="500">MAGNITUDE</text>
+                      <text x="559" y="99" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9.5" fill="var(--ink)" font-weight="500">COMPARATORS</text>
+                    </g>
+
+                    <line x1="618" y1="88" x2="642" y2="88" stroke="var(--copper)" stroke-width="1.3" />
+                    <polygon points="642,85 648,88 642,91" fill="var(--copper)" />
+                    <text x="671" y="91" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9.5" fill="var(--copper)" font-weight="500">ALARM</text>
+                  </svg>
+
+                  <div class="stage-buttons" role="group" aria-label="ASIC Flow Stages">
+                    <button type="button" class="stage-btn is-active" data-stage="0">
+                      <span class="s-num">STAGE 01</span>
+                      <span class="s-name">Verilog HDL RTL</span>
+                    </button>
+                    <button type="button" class="stage-btn" data-stage="1">
+                      <span class="s-num">STAGE 02</span>
+                      <span class="s-name">Icarus &amp; GTKWave</span>
+                    </button>
+                    <button type="button" class="stage-btn" data-stage="2">
+                      <span class="s-num">STAGE 03</span>
+                      <span class="s-name">Yosys Synthesis</span>
+                    </button>
+                    <button type="button" class="stage-btn" data-stage="3">
+                      <span class="s-num">STAGE 04</span>
+                      <span class="s-name">OpenLane 2 / GDSII</span>
+                    </button>
+                  </div>
+
+                  <div class="stage-detail" id="asic-stage-detail">
+                    <strong>STAGE 01 // RTL:</strong> Modular synchronous Verilog HDL architecture partitioning FSM control, 10-bit trigger pulse generation, 16-bit echo width counting, and combinational distance comparators at 20 MHz.
+                  </div>
+                </div>
+
+                <!-- Pane B: Interactive GTKWave-Style Timing Inspector -->
+                <div class="instrument-pane" id="asic-pane-wave">
+                  <div class="wave-wrap" id="wave-wrap" aria-label="Interactive 20 MHz digital waveform analyzer — move pointer to scrub timing states">
+                    <svg class="wave-svg" id="wave-svg" viewBox="0 0 700 206" xmlns="http://www.w3.org/2000/svg">
+                      <rect x="0" y="0" width="700" height="206" fill="var(--bg)" stroke="var(--rule)" stroke-width="1" />
+
+                      <!-- Signal Labels Column -->
+                      <rect x="1" y="1" width="118" height="204" fill="var(--bg-elevated)" />
+                      <line x1="119" y1="0" x2="119" y2="206" stroke="var(--rule-strong)" stroke-width="1" />
+
+                      <!-- Vertical Time Grid Lines -->
+                      <g stroke="var(--rule)" stroke-width="0.7" stroke-dasharray="2 3">
+                        <line x1="215" y1="22" x2="215" y2="205" />
+                        <line x1="312" y1="22" x2="312" y2="205" />
+                        <line x1="435" y1="22" x2="435" y2="205" />
+                        <line x1="560" y1="22" x2="560" y2="205" />
+                      </g>
+
+                      <!-- FSM Phase Band Header -->
+                      <g font-family="IBM Plex Mono, monospace" font-size="9" fill="var(--ink-muted)">
+                        <text x="167" y="15" text-anchor="middle">IDLE</text>
+                        <text x="263" y="15" text-anchor="middle">TRIGGER</text>
+                        <text x="373" y="15" text-anchor="middle">WAIT_ECHO</text>
+                        <text x="497" y="15" text-anchor="middle">ECHO_COUNT</text>
+                        <text x="630" y="15" text-anchor="middle" fill="var(--copper)">COMPARE / ALARM</text>
+                      </g>
+                      <line x1="119" y1="22" x2="700" y2="22" stroke="var(--rule)" stroke-width="1" />
+
+                      <!-- Row Labels -->
+                      <g font-family="IBM Plex Mono, monospace" font-size="10" fill="var(--ink)">
+                        <text x="14" y="48">CLK (20MHz)</text>
+                        <text x="14" y="84">TRIG_10B</text>
+                        <text x="14" y="120">ECHO_IN</text>
+                        <text x="14" y="156">CNT_16B</text>
+                        <text x="14" y="190" fill="var(--copper)">ALARM_OUT</text>
+                      </g>
+
+                      <!-- Horizontal Row Dividers -->
+                      <g stroke="var(--rule)" stroke-width="0.7">
+                        <line x1="1" y1="60" x2="700" y2="60" />
+                        <line x1="1" y1="96" x2="700" y2="96" />
+                        <line x1="1" y1="132" x2="700" y2="132" />
+                        <line x1="1" y1="168" x2="700" y2="168" />
+                      </g>
+
+                      <!-- CLK 20MHz Square Wave -->
+                      <path d="M 122 50 L 134 50 L 134 34 L 146 34 L 146 50 L 158 50 L 158 34 L 170 34 L 170 50 L 182 50 L 182 34 L 194 34 L 194 50 L 206 50 L 206 34 L 218 34 L 218 50 L 230 50 L 230 34 L 242 34 L 242 50 L 254 50 L 254 34 L 266 34 L 266 50 L 278 50 L 278 34 L 290 34 L 290 50 L 302 50 L 302 34 L 314 34 L 314 50 L 326 50 L 326 34 L 338 34 L 338 50 L 350 50 L 350 34 L 362 34 L 362 50 L 374 50 L 374 34 L 386 34 L 386 50 L 398 50 L 398 34 L 410 34 L 410 50 L 422 50 L 422 34 L 434 34 L 434 50 L 446 50 L 446 34 L 458 34 L 458 50 L 470 50 L 470 34 L 482 34 L 482 50 L 494 50 L 494 34 L 506 34 L 506 50 L 518 50 L 518 34 L 530 34 L 530 50 L 542 50 L 542 34 L 554 34 L 554 50 L 566 50 L 566 34 L 578 34 L 578 50 L 590 50 L 590 34 L 602 34 L 602 50 L 614 50 L 614 34 L 626 34 L 626 50 L 638 50 L 638 34 L 650 34 L 650 50 L 662 50 L 662 34 L 674 34 L 674 50 L 694 50" stroke="var(--ink-muted)" stroke-width="1.2" fill="none" />
+
+                      <!-- TRIG_10B Pulse -->
+                      <path d="M 122 86 L 215 86 L 215 70 L 312 70 L 312 86 L 694 86" stroke="var(--navy)" stroke-width="1.5" fill="none" />
+
+                      <!-- ECHO_IN Return Pulse -->
+                      <path d="M 122 122 L 435 122 L 435 106 L 560 106 L 560 122 L 694 122" stroke="var(--ink)" stroke-width="1.5" fill="none" />
+
+                      <!-- 16-bit Echo Counter Bus Band -->
+                      <polygon points="122,150 435,150 441,142 554,142 560,150 694,150 560,150 554,158 441,158 435,150" fill="var(--navy-wash)" stroke="var(--navy)" stroke-width="1.2" />
+                      <text x="497" y="153" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9" fill="var(--navy)">COUNTING [15:0]</text>
+
+                      <!-- ALARM_OUT -->
+                      <path d="M 122 194 L 560 194 L 560 178 L 694 178" stroke="var(--copper)" stroke-width="1.6" fill="none" />
+
+                      <!-- Interactive Vertical Cursor -->
+                      <line id="wave-cursor" x1="497" y1="22" x2="497" y2="205" stroke="var(--copper)" stroke-width="1.3" stroke-dasharray="3 2" />
+                    </svg>
+                  </div>
+
+                  <div class="wave-readout" id="wave-readout">
+                    <span>FSM: <strong class="wave-state-badge" id="w-state">ECHO_COUNT</strong></span>
+                    <span>TRIG_10B: <strong id="w-trig">0</strong></span>
+                    <span>ECHO_IN: <strong id="w-echo">1</strong></span>
+                    <span>ALARM_OUT: <strong id="w-alarm">0</strong></span>
+                    <span style="color:var(--ink-muted)">Move cursor across waveform &harr;</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="spec-row">
+              <span class="spec-label">Toolchain</span>
+              <span class="spec-items">Verilog HDL &middot; Icarus Verilog &middot; GTKWave &middot; OpenLane 2 &middot; Yosys &middot; Magic &middot; KLayout</span>
+            </div>
+          </article>
+
+          <!-- Project 02: Interactive Radix-2 Booth's Algorithm Multiplier -->
+          <article id="proj-02" class="project-item" data-category="vlsi">
+            <div class="project-top">
+              <div class="project-title-wrap">
+                <span class="project-num">02</span>
+                <h3 class="project-title">Design and Implementation of an n-bit Booth&rsquo;s Algorithm Multiplier</h3>
+              </div>
+              <span class="project-domain">Digital RTL</span>
+            </div>
+
+            <p class="project-desc">
+              Architected a fully parameterizable Booth&rsquo;s algorithm multiplier in Verilog HDL,
+              enabling efficient arithmetic operations for signed operands of arbitrary bit widths
+              (n-bits) with simulation verification in Icarus Verilog and EPwave.
+            </p>
+
+            <div class="instrument-box">
+              <div class="instrument-toolbar">
+                <span class="instrument-title">FIG. 02 &mdash; Live Radix-2 Booth Register Trace (4-Bit Signed Two&rsquo;s Complement)</span>
+                <div class="booth-presets" role="group" aria-label="Booth Multiplier Test Vectors">
+                  <button type="button" class="tab-btn is-active" data-booth="-5,3">&minus;5 &times; 3</button>
+                  <button type="button" class="tab-btn" data-booth="7,-6">7 &times; &minus;6</button>
+                  <button type="button" class="tab-btn" data-booth="-6,-5">&minus;6 &times; &minus;5</button>
+                  <button type="button" class="tab-btn" data-booth="6,5">6 &times; 5</button>
+                </div>
+              </div>
+
+              <div class="instrument-body">
+                <div class="booth-controls">
+                  <span class="booth-summary" id="booth-summary">M = &minus;5 (1011) &middot; Q = 3 (0011) &rarr; Product = <strong>&minus;15 (11110001)</strong></span>
+                </div>
+                <table class="reg-table" aria-label="Booth Algorithm Step-by-Step Register Trace">
+                  <thead>
+                    <tr>
+                      <th>Cycle</th>
+                      <th>Pair (Q<sub>0</sub>Q<sub>&minus;1</sub>)</th>
+                      <th>Operation</th>
+                      <th>Acc (A)</th>
+                      <th>Mult (Q)</th>
+                      <th>Q<sub>&minus;1</sub></th>
+                    </tr>
+                  </thead>
+                  <tbody id="booth-tbody"></tbody>
+                </table>
+              </div>
+            </div>
+
+            <div class="spec-row">
+              <span class="spec-label">Toolchain</span>
+              <span class="spec-items">Verilog HDL &middot; Icarus Verilog &middot; EPwave</span>
+            </div>
+          </article>
+
+          <!-- Project 03: STM32 Air Quality Monitoring System -->
+          <article id="proj-03" class="project-item" data-category="hardware">
+            <div class="project-top">
+              <div class="project-title-wrap">
+                <span class="project-num">03</span>
+                <h3 class="project-title">Real-Time Air Quality Monitoring System for Domestic Applications</h3>
+              </div>
+              <span class="project-domain">Embedded Systems</span>
+            </div>
+            <p class="project-desc">
+              Developed a real-time, low-cost air quality monitoring system utilizing an STM32F103C8T6
+              (Blue Pill) microcontroller in C to interface MQ-135 gas, PM2.5 dust, and DS18B20
+              temperature sensors to measure and display domestic pollutant levels.
+            </p>
+            <div class="spec-row">
+              <span class="spec-label">Hardware &amp; Tools</span>
+              <span class="spec-items">STM32F103C8T6 &middot; C &middot; MQ-135 &middot; PM2.5 &middot; DS18B20 &middot; ST-Link V2 &middot; Arduino IDE &middot; VS Code</span>
+            </div>
+          </article>
+
+          <!-- Project 04: 4-Bit Binary Calculator -->
+          <article id="proj-04" class="project-item" data-category="hardware">
+            <div class="project-top">
+              <div class="project-title-wrap">
+                <span class="project-num">04</span>
+                <h3 class="project-title">4-Bit Binary Calculator Using Logic Gates and ICs</h3>
+              </div>
+              <span class="project-domain">Discrete Digital Logic</span>
+            </div>
+            <p class="project-desc">
+              Built a 4-bit binary calculator executing addition, subtraction, and multiplication
+              exclusively using 74-series logic ICs (7483, 7404, 7408, 74153), incorporating a 2-bit
+              operation selector and LED output indicators simulated in Proteus.
+            </p>
+            <div class="spec-row">
+              <span class="spec-label">Components &amp; EDA</span>
+              <span class="spec-items">7483 (4-Bit Adder) &middot; 7404 (NOT) &middot; 7408 (AND) &middot; 74153 (MUX) &middot; Proteus</span>
+            </div>
+          </article>
+
+          <!-- Project 05: AODV MANET Black Hole Attack with Tufte PDR Visualization -->
+          <article id="proj-05" class="project-item" data-category="networks">
+            <div class="project-top">
+              <div class="project-title-wrap">
+                <span class="project-num">05</span>
+                <h3 class="project-title">Black Hole Attack Simulation on AODV Routing Protocol in MANETs</h3>
+              </div>
+              <span class="project-domain">Protocol Analysis</span>
+            </div>
+            <p class="project-desc">
+              Configured a 50-node Mobile Ad-hoc Network (MANET) simulation to model a Black Hole
+              attack on the AODV routing protocol by altering Route Reply handling to intercept and
+              drop data packets. Analyzed network performance degradation, demonstrating a drop in
+              Packet Delivery Ratio (PDR) from a 98% baseline to under 20% during the attack phase.
+            </p>
+
+            <div class="instrument-box">
+              <div class="instrument-toolbar">
+                <span class="instrument-title">FIG. 03 &mdash; Measured Packet Delivery Ratio (50-Node AODV MANET)</span>
+              </div>
+              <div class="instrument-body">
+                <div class="pdr-grid">
+                  <svg class="wave-svg" viewBox="0 0 420 120" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="PDR comparison bar graph: 98 percent baseline versus under 20 percent attack phase">
+                    <line x1="92" y1="14" x2="92" y2="104" stroke="var(--rule-strong)" stroke-width="1" />
+                    <line x1="92" y1="104" x2="400" y2="104" stroke="var(--rule-strong)" stroke-width="1" />
+
+                    <!-- Baseline Bar (98%) -->
+                    <text x="84" y="42" text-anchor="end" font-family="IBM Plex Mono, monospace" font-size="10" fill="var(--ink)">BASELINE</text>
+                    <rect x="93" y="27" width="290" height="22" fill="var(--navy)" />
+                    <text x="390" y="42" font-family="IBM Plex Mono, monospace" font-size="10.5" fill="var(--ink)" font-weight="500">98%</text>
+
+                    <!-- Attack Phase Bar (<20%) -->
+                    <text x="84" y="82" text-anchor="end" font-family="IBM Plex Mono, monospace" font-size="10" fill="var(--copper)">ATTACK</text>
+                    <rect x="93" y="67" width="56" height="22" fill="var(--copper)" />
+                    <text x="157" y="82" font-family="IBM Plex Mono, monospace" font-size="10.5" fill="var(--copper)" font-weight="500">&lt;20%</text>
+
+                    <!-- Axis Labels -->
+                    <text x="92" y="116" font-family="IBM Plex Mono, monospace" font-size="8.5" fill="var(--ink-muted)">0%</text>
+                    <text x="237" y="116" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="8.5" fill="var(--ink-muted)">50%</text>
+                    <text x="388" y="116" text-anchor="end" font-family="IBM Plex Mono, monospace" font-size="8.5" fill="var(--ink-muted)">100% PDR</text>
+                  </svg>
+
+                  <div class="pdr-stats">
+                    <div class="pdr-stat-box">
+                      <span>NETWORK TOPOLOGY</span>
+                      <strong>50 Nodes</strong>
+                    </div>
+                    <div class="pdr-stat-box is-alert">
+                      <span>PDR DEGRADATION</span>
+                      <strong>98% &rarr; &lt;20%</strong>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="spec-row">
+              <span class="spec-label">Scope</span>
+              <span class="spec-items">Network Simulation &middot; AODV Routing Protocol &middot; RREP Spoofing &amp; Packet Drop Analysis</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 / Technical Stack -->
+    <section id="stack" class="section reveal" aria-labelledby="heading-stack">
+      <div class="section-rail">
+        <span class="section-index">03 / Stack</span>
+        <h2 id="heading-stack" class="section-title">Tools &amp; Languages</h2>
+        <p class="section-subtitle">EDA toolchains, bench instrumentation, and programming languages used across coursework and labs.</p>
+      </div>
+
+      <div class="section-body">
+        <div class="stack-row">
+          <div class="stack-category">Hardware &amp; Digital Design</div>
+          <div class="stack-items">
+            Verilog HDL, RTL Design, ASIC Flow, FSM Design, OpenLane 2, KLayout, Yosys,
+            Icarus Verilog, GTKWave, Magic, Vivado, Multisim, LTspice, Proteus
+          </div>
+        </div>
+
+        <div class="stack-row">
+          <div class="stack-category">Embedded &amp; Hardware</div>
+          <div class="stack-items">
+            STM32 Microcontrollers, Keil Vision 4, Arduino, UART, SPI, I2C, NFC Interfacing,
+            SMD &amp; Through-hole Soldering, Breadboarding, Wire Splicing, Circuit Validation
+          </div>
+        </div>
+
+        <div class="stack-row">
+          <div class="stack-category">Programming Languages</div>
+          <div class="stack-items">
+            Verilog, C, Basic Python, Assembly Language, MATLAB
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 / Education -->
+    <section id="education" class="section reveal" aria-labelledby="heading-education">
+      <div class="section-rail">
+        <span class="section-index">04 / Education</span>
+        <h2 id="heading-education" class="section-title">Academic Record</h2>
+      </div>
+
+      <div class="section-body">
+        <article class="edu-item">
+          <div class="entry-head">
+            <h3 class="entry-role">Bachelor of Technology &mdash; Electronics and Communication Engineering</h3>
+            <span class="entry-date">2023 &ndash; 2027</span>
+          </div>
+          <p class="entry-org">Manipal Institute of Technology, MAHE &middot; Manipal, Karnataka</p>
+
+          <div class="coursework-block">
+            <div class="coursework-group">
+              <strong>Core Coursework</strong>
+              VLSI Design, System on Chip (SoC) Design, Wireless Communication, Digital Signal Processing,
+              Microprocessors, Analog &amp; Digital Communication, Modern Control Theory, Microwave Engineering,
+              Signals &amp; Systems, Electromagnetic Waves, Network Analysis, Sensor Technology.
+            </div>
+            <div class="coursework-group">
+              <strong>Design &amp; Labs</strong>
+              VLSI Lab, Communication Systems Lab, Digital Signal Processing Lab, Electronic System Design Lab,
+              Microprocessor Lab, Digital System Design, Engineering Graphics.
+            </div>
+          </div>
+        </article>
+
+        <article class="edu-item">
+          <div class="entry-head">
+            <h3 class="entry-role">Senior School Certificate Examination (Class XII)</h3>
+            <span class="entry-date">2023 &middot; 93.8%</span>
+          </div>
+          <p class="entry-org">Velammal Bodhi Campus &middot; Chennai, Tamil Nadu</p>
+        </article>
+
+        <article class="edu-item">
+          <div class="entry-head">
+            <h3 class="entry-role">Secondary School Examination (Class X)</h3>
+            <span class="entry-date">2021 &middot; 92.8%</span>
+          </div>
+          <p class="entry-org">Velammal Bodhi Campus &middot; Chennai, Tamil Nadu</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 05 / Certifications (All 7 Verified Credentials) -->
+    <section id="certifications" class="section reveal" aria-labelledby="heading-certifications">
+      <div class="section-rail">
+        <span class="section-index">05 / Credentials</span>
+        <h2 id="heading-certifications" class="section-title">Certifications</h2>
+        <p class="section-subtitle">Seven verified technical courses spanning VLSI physical design, RTL-to-GDS flows, and computing.</p>
+      </div>
+
+      <div class="section-body">
+        <div class="cert-group">
+          <div class="cert-group-head">
+            <span>VLSI &amp; Silicon Design Specialization</span>
+            <span>NPTEL (03)</span>
+          </div>
+          <table class="cert-table" aria-label="NPTEL VLSI Certifications">
+            <tbody>
+              <tr>
+                <td class="cert-num">01</td>
+                <td class="cert-name">VLSI Physical Design with Timing Analysis</td>
+                <td class="cert-issuer">NPTEL</td>
+              </tr>
+              <tr>
+                <td class="cert-num">02</td>
+                <td class="cert-name">VLSI Design Flow: RTL to GDS</td>
+                <td class="cert-issuer">NPTEL</td>
+              </tr>
+              <tr>
+                <td class="cert-num">03</td>
+                <td class="cert-name">C-Based VLSI Design</td>
+                <td class="cert-issuer">NPTEL</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="cert-group">
+          <div class="cert-group-head">
+            <span>Computing &amp; Algorithmic Foundations</span>
+            <span>Coursera (04)</span>
+          </div>
+          <table class="cert-table" aria-label="Coursera Computing Certifications">
+            <tbody>
+              <tr>
+                <td class="cert-num">04</td>
+                <td class="cert-name">Algorithmic Thinking</td>
+                <td class="cert-issuer">Coursera</td>
+              </tr>
+              <tr>
+                <td class="cert-num">05</td>
+                <td class="cert-name">Principles of Computing (Part 2)</td>
+                <td class="cert-issuer">Coursera</td>
+              </tr>
+              <tr>
+                <td class="cert-num">06</td>
+                <td class="cert-name">Principles of Computing (Part 1)</td>
+                <td class="cert-issuer">Coursera</td>
+              </tr>
+              <tr>
+                <td class="cert-num">07</td>
+                <td class="cert-name">An Introduction to Interactive Programming in Python</td>
+                <td class="cert-issuer">Coursera</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 / Contact -->
+    <section id="contact" class="section reveal" aria-labelledby="heading-contact">
+      <div class="section-rail">
+        <span class="section-index">06 / Contact</span>
+        <h2 id="heading-contact" class="section-title">Correspondence</h2>
+        <p class="section-subtitle">Open to 6-month 8th-semester VLSI internships (Jan 2027) and 2027 graduate hardware roles.</p>
+      </div>
+
+      <div class="section-body">
+        <div class="contact-grid">
+          <div class="contact-item">
+            <span class="meta-label">Email</span>
+            <a href="mailto:kvtarun2005@gmail.com">kvtarun2005@gmail.com</a>
+          </div>
+          <div class="contact-item">
+            <span class="meta-label">Phone</span>
+            <a href="tel:+919344515220">+91 9344515220</a>
+          </div>
+          <div class="contact-item">
+            <span class="meta-label">LinkedIn</span>
+            <a href="https://www.linkedin.com/in/tarun-kumar-133b012b8" target="_blank" rel="noopener noreferrer">linkedin.com/in/tarun-kumar-133b012b8</a>
+          </div>
+          <div class="contact-item">
+            <span class="meta-label">GitHub</span>
+            <a href="https://github.com/Tarunkumarkv" target="_blank" rel="noopener noreferrer">github.com/Tarunkumarkv</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <span>Tarun Kumar K.V &mdash; Electronics &amp; Communication Engineering</span>
+    <span>Manipal Institute of Technology, MAHE</span>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
